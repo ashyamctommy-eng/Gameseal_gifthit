@@ -1,0 +1,7 @@
+[volumes]
+data = "/app/data"
+
+[deploy]
+startCommand = "python gameseal_bot.py"
+healthcheckPath = "/"
+healthcheckTimeout = 100
